@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>Függvény</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1>
+                <a href="./szintaxis.html"
+                    ><img
+                        src="../angle-square-left.png"
+                        id="jobb-ikon"
+                /></a>
+                <a href="./index.html">Mi a függvény?</a>
+                <!-- <a href="#"
+                    ><img
+                        src="../angle-square-right.png"
+                        id="jobb-ikon"
+                /></a> -->
+            </h1>
+            <h3><ins>Kezdjük egy példával:</ins></h3>
+            <div class="kod-tarto">
+                <div class="kod-bal">
+                    <p><code class="allomany">main.py</code></p>
+                    <pre><code>
+<span class="kiemel">def osszeadas(elsoSzam, masodikSzam):
+    osszeg = elsoSzam + masodikSzam
+    return osszeg</span>
+
+# Valami egyéb kód...	
+# Első osszeadas hívás 
+<span class="kiemel">print(osszeadas(12, 24))</span>
+
+# Valami egyéb kód...	
+# Második osszeadas hívás
+<span class="kiemel">print(osszeadas(-89, 65))</span>
+
+# Valami egyéb kód...	
+			</code></pre>
+                </div>
+                <!-- <div class="kod-jobb"></div> -->
+            </div>
+            <ul>
+                <li>
+                    A példából is látható, hogy a
+                    <span class="kiemel">függvény</span> elsődleges célja a
+                    kódimétlés elkerülése. Elég egyszer megírni a vonatkozó
+                    kódot. Majd a rendszer
+                    <span class="kiemel">behelyettesíti</span> (meghívja) az
+                    adott helyeken.
+                </li>
+                <li>
+                    A másik célja közvetlenül az elsőből következik. Az hogy
+                    elég csak egy helyen javítani a felmerülő hibákat. És nem
+                    mint a példában legalább két helyen.
+                </li>
+            </ul>
+            <h3><ins>Felépítése:</ins></h3>
+            <ol>
+                <li>
+                    <code>def</code> - egy szó, annak jelölésére, hogy most egy
+                    függvényt fogunk létrehozni.
+                </li>
+                <!-- <li>
+                    <span class="kiemel"
+                        >Kötelező szóköz a <code>def</code> után!</span
+                    >
+                </li> -->
+                <li>
+                    <code>osszeadas</code> - a függvény neve.
+                    <span class="kiemel"
+                        >Ezzel tudunk rá a későbbiekben hivatkozni!</span
+                    >
+                </li>
+                <li>
+                    <code>(elsoSzam, masodikSzam)</code> - paraméterlista.
+                    <br /><span class="kiemel"
+                        >Nem kötelező paraméterértéket tartalmaznia! Ekkor simán
+                        csak: (). De ez akkor is kötelező!!!</span
+                    ><br />
+                    Ezeket a változókat fogom használni a függvény belsejében.
+                    <br />Ezek majd a hívás helyén kapnak konkrét értéket. Ekkor
+                    már <span class="kiemel">argumentum</span>oknak hívjuk
+                    őket.<br /><b>Például:</b> <code>osszeadas(12, 24)</code
+                    ><br /><b>Például:</b>
+                    <code>osszeadas(-89, 65)</code>
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >Az elmaradhatatlan <code>:</code> a sor végén!!!</span
+                    >
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >A szintén elmaradhatatlan <code>tabulator</code>-nyi
+                        behúzás a következő sor(ok) elején!!!</span
+                    >
+                </li>
+                <li>
+                    <code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;osszeg = elsoSzam +
+                        masodikSzam</code
+                    >
+                    - maga a függvény törzse.
+                    <span class="kiemel">Több sorból is állhat!</span>
+                </li>
+                <li>
+                    <code>&nbsp;&nbsp;&nbsp;&nbsp;return osszeg</code> - a
+                    függvény visszatérési értéke.
+                    <span class="kiemel">Nem kötelező!</span> <br />Általában
+                    valamilyen számítási folyamat végeredménye. <br />
+                    <span class="kiemel"
+                        >Ezzel az értékkel később még szeretnénk dolgozni a
+                        hívás helyén.</span
+                    >
+                    <br />
+                    <span class="kiemel"
+                        >Ezután már semmit nem szabad írni a függvénybe!!!</span
+                    >
+                    <br />
+                    Esetleg csak kommentet.
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >Miután befejeztük a függvény szerkesztését, mindig
+                        visszalépünk a <code>def</code> vonalába a
+                        szerkesztőben!!!</span
+                    >
+                </li>
+            </ol>
+            <p>
+                <a
+                    href="./fuggveny_feladatok.html"
+                    id="feladat-link"
+                    >Feladatok</a
+                >
+            </p>
+        </div>
+    </body>
+</html>

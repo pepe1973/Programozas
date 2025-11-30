@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>Python nyelv szintaxisa feladatok</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1>
+                <a href="./szintaxis.html">Python nyelv szintaxisa feladatok</a>
+            </h1>
+            <div id="feladat-gombok">
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(0)"
+                >
+                    Feladat 1
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(1)"
+                >
+                    Feladat 2
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(2)"
+                >
+                    Feladat 3
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(3)"
+                >
+                    Feladat 4
+                </button>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: block"
+            >
+                <p>
+                    Javítsuk ki a hibákat a kódban. Ahol komment lehet jelöljük:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+Ez a sor nem fog látszódni.
+
+def fuggveny():
+ a = 12 b = 18
+  osszeg = a + b
+  print(f"Az összeg: {osszeg}")
+
+    print("Most már a függvény után vagyunk!")
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(0)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+# Ez a sor nem fog látszódni.
+
+def fuggveny():
+    a = 12 b = 18
+    osszeg = a + b
+    print(f"Az összeg: {osszeg}")
+
+print("Most már a függvény után vagyunk!")
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Javítsuk ki a hibákat a kódban. Ahol komment lehet jelöljük:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+if (12 &lt; 24):
+    nev = input("Kérem a neved: ")
+        if nev == "Zebulon":
+       print(f"Hello {nev}!")
+    
+    print("Ezt később majd ki kell törölni!")
+  Szerintem egy tökéletes kódot írtam.
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(1)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+if (12 &lt; 24):
+    nev = input("Kérem a neved: ")
+    if nev == "Zebulon":
+        print(f"Hello {nev}!")
+
+"""        
+print("Ezt később majd ki kell törölni!")
+Szerintem egy tökéletes kódot írtam.
+"""        
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Javítsuk ki a hibákat a kódban. Ahol komment lehet jelöljük:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def fuggveny()
+    valtozo1 = 1, valtozo2 = 2
+    osszeg; atlag = (valtozo1 + valtozo2), osszeg / 2
+    Most megnézzük melyik a nagyobb!
+     if osszeg &lt; atlag
+     print(f"Az átlag nagyobb, mint az összeg")
+     
+  Hát ez tele van hibákkal!
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(2)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def fuggveny():
+    valtozo1 = 1; valtozo2 = 2
+    osszeg, atlag = (valtozo1 + valtozo2), osszeg / 2
+    # Most megnézzük melyik a nagyobb!
+    if osszeg &lt; atlag:
+        print(f"Az átlag nagyobb, mint az összeg")
+     
+# Hát ez tele van hibákkal!
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Javítsuk ki a hibákat a kódban. Ahol komment lehet jelöljük:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+valtozo = "Ez itt egy nagyon
+    hosszú szöveg, amit nem
+    lehet egy sorba kiírni."
+
+  print(valtozo)
+
+     Remélem most már több ilyen hibát nem fogok elkövetni.
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(3)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+valtozo = "Ez itt egy nagyon \
+hosszú szöveg, amit nem \
+lehet egy sorba kiírni."
+
+print(valtozo)
+
+# Remélem most már több ilyen hibát nem fogok elkövetni.
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+        </div>
+        <script>
+            let rejtett = document.querySelectorAll('.rejtett');
+
+            function megoldas(i) {
+                if (rejtett[i].style.display === 'grid')
+                    rejtett[i].style.display = 'none';
+                else if (rejtett[i].style.display === 'none')
+                    rejtett[i].style.display = 'grid';
+            }
+
+            let feladatTarto = document.querySelectorAll('.feladat-tarto');
+
+            function kinyit(index) {
+                for (let i = 0; i < feladatTarto.length; i++) {
+                    if (i === index) {
+                        feladatTarto[i].style.display = 'block';
+                    } else {
+                        feladatTarto[i].style.display = 'none';
+                    }
+                }
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>Függvény feladatok</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1><a href="./fuggveny.html">Függvény feladatok</a></h1>
+            <div id="feladat-gombok">
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(0)"
+                >
+                    Feladat 1
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(1)"
+                >
+                    Feladat 2
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(2)"
+                >
+                    Feladat 3
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(3)"
+                >
+                    Feladat 4
+                </button>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: block"
+            >
+                <p>Hozzuk egyszerűbb formára a következő kódot:</p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+
+nev = input("Kérem a neved: ")
+print(f"Hello {nev}!")
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(0)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def udvozol():
+    nev = input("Kérem a neved: ")
+    print(f"Hello {nev}!")
+
+udvozol()
+udvozol()
+udvozol()
+udvozol()
+udvozol()
+udvozol()
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>Hozzuk egyszerűbb formára a következő kódot:</p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+osszeg = 1 + 1
+print(osszeg)
+
+osszeg = 1 + 2
+print(osszeg)
+
+osszeg = 1 + 3
+print(osszeg)
+
+osszeg = 1 + 4
+print(osszeg)
+
+osszeg = 1 + 5
+print(osszeg)
+
+osszeg = 1 + 6
+print(osszeg)
+
+osszeg = 1 + 7
+print(osszeg)
+
+osszeg = 1 + 8
+print(osszeg)
+
+osszeg = 1 + 9
+print(osszeg)
+
+osszeg = 1 + 10
+print(osszeg)
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(1)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def szamol(szam):
+    osszeg = 1 + szam
+    print(osszeg)
+
+szamol(1)
+szamol(2)
+szamol(3)
+szamol(4)
+szamol(5)
+szamol(6)
+szamol(7)
+szamol(8)
+szamol(9)
+szamol(10)
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Hozzuk egyszerűbb formára a következő kódot. Ez már egy
+                    kicsit összetettebb feladat:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+print("Most átlagot fogunk számolni.")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+osszeg1 = elsoSzam + masodikSzam
+
+print("Kérjünk be két újabb számot!")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+osszeg2 = elsoSzam + masodikSzam
+
+print("Kérjünk be még két újabb számot!")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+osszeg3 = elsoSzam + masodikSzam
+
+atlag = (osszeg1 + osszeg2 + osszeg3) / 3
+
+print(f"Az összegek átlaga: {atlag}")
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(2)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def osszegSzamol():
+    elsoSzam = int(input("Kérem az első számot: "))
+    masodikSzam = int(input("Kérem a második számot: "))
+    osszeg = elsoSzam + masodikSzam
+    return osszeg
+
+print("Most átlagot fogunk számolni.")
+
+osszeg1 = osszegSzamol()
+
+print("Kérjünk be két újabb számot!")
+
+osszeg2 = osszegSzamol()
+
+print("Kérjünk be még két újabb számot!")
+
+osszeg3 = osszegSzamol()
+
+atlag = (osszeg1 + osszeg2 + osszeg3) / 3
+
+print(f"Az összegek átlaga: {atlag}")
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Hozzuk egyszerűbb formára a következő kódot. Bonyolítsuk
+                    tovább az előző feladatot. Minden összegzésnél hozzunk be
+                    egy újabb számot. Figyeljük meg, mennyivel egyszerűbb a
+                    függvényes megoldásnál a változtatás:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+print("Most átlagot fogunk számolni.")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+harmadikSzam = int(input("Kérem a harmadik számot: "))
+osszeg1 = elsoSzam + masodikSzam + harmadik
+
+print("Kérjünk be három újabb számot!")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+harmadikSzam = int(input("Kérem a harmadik számot: "))
+osszeg2 = elsoSzam + masodikSzam + harmadikSzam 
+
+print("Kérjünk be még három újabb számot!")
+
+elsoSzam = int(input("Kérem az első számot: "))
+masodikSzam = int(input("Kérem a második számot: "))
+harmadikSzam = int(input("Kérem a harmadik számot: "))
+osszeg3 = elsoSzam + masodikSzam + harmadikSzam 
+ 
+atlag = (osszeg1 + osszeg2 + osszeg3) / 3
+
+print(f"Az összegek átlaga: {atlag}")
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(3)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">main.py</code></p>
+                        <pre><code>
+def osszegSzamol():
+    elsoSzam = int(input("Kérem az első számot: "))
+    masodikSzam = int(input("Kérem a második számot: "))
+    harmadikSzam = int(input("Kérem a harmadik számot: "))
+    osszeg = elsoSzam + masodikSzam + harmadikSzam
+    return osszeg
+
+print("Most átlagot fogunk számolni.")
+
+osszeg1 = osszegSzamol()
+
+print("Kérjünk be három újabb számot!")
+
+osszeg2 = osszegSzamol()
+
+print("Kérjünk be még három újabb számot!")
+
+osszeg3 = osszegSzamol()
+
+atlag = (osszeg1 + osszeg2 + osszeg3) / 3
+
+print(f"Az összegek átlaga: {atlag}")
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+        </div>
+        <script>
+            let rejtett = document.querySelectorAll('.rejtett');
+
+            function megoldas(i) {
+                if (rejtett[i].style.display === 'grid')
+                    rejtett[i].style.display = 'none';
+                else if (rejtett[i].style.display === 'none')
+                    rejtett[i].style.display = 'grid';
+            }
+
+            let feladatTarto = document.querySelectorAll('.feladat-tarto');
+
+            function kinyit(index) {
+                for (let i = 0; i < feladatTarto.length; i++) {
+                    if (i === index) {
+                        feladatTarto[i].style.display = 'block';
+                    } else {
+                        feladatTarto[i].style.display = 'none';
+                    }
+                }
+            }
+        </script>
+    </body>
+</html>

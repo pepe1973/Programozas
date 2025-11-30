@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>Python nyelv szintaxisa</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1>
+                <a href="./jellemzok.html"
+                    ><img
+                        src="../angle-square-left.png"
+                        id="jobb-ikon"
+                /></a>
+                <a href="./index.html">Python nyelv szintaxisa</a
+                ><a href="./valtozok.html"
+                    ><img
+                        src="../angle-square-right.png"
+                        id="jobb-ikon"
+                /></a>
+            </h1>
+            <h3><ins>Kezdjük egy példával:</ins></h3>
+            <div class="kod-tarto">
+                <div class="kod-bal">
+                    <p><code class="allomany">main.py</code></p>
+                    <pre><code>
+<span class="kiemel"># Ez itt egy megjegyzés, komment!</span>
+def fuggveny():
+	<span class="kiemel"># Behúzott sorok kezdése (függvény).</span>
+	<span class="kiemel"># print("Nem lesz kiírva a konzolra!")
+	valtozo1 = "Egy függvény "; valtozo2 = "kódcsomagjában vagyok!" 
+	print(f"Szöveg: {valtozo1} {valtozo2}")</span>
+	if (1 &lt; 2):
+		<span class="kiemel"># Behúzott sorok kezdése (if).</span>
+		ujabbValtozo = <span class="kiemel">"Most egy beágyazott \
+		elágazás kódcsomagjában \
+		vagyok!"</span>
+		print(f"Szöveg: {ujabbValtozo}")
+		<span class="kiemel"># Behúzott sorok vége (if).</span>
+	print("Ez az elágazás után, de még a függvényen balül van.")
+	<span class="kiemel"># Behúzott sorok vége (függvény).</span>
+
+<span class="kiemel">a, b = 12, 24</span>
+print(f"{a} + {b} = {a + b}")
+
+<span class="kiemel">nev = input("Mi a neved: ")</span>
+
+"""
+Többsoros komment jelölése,
+ha nem akarunk minden
+sor elé #-karaktert tenni!
+"""	
+			</code></pre>
+                </div>
+                <!-- <div class="kod-jobb"></div> -->
+            </div>
+            <h3><ins>Részletek:</ins></h3>
+            <ol>
+                <li>
+                    <code># Ez itt egy megjegyzés, komment!</code> - a Python
+                    nyelvben a kommentek jelölésére a <code>#</code> karaktert
+                    használjuk. <br />Kommenteket a kód dokumentálására
+                    használjuk. <br />
+                    Illetve megjegyzések elhelyezésére. <br /><span
+                        class="kiemel"
+                        >A kommenteket az értelmező figyelmen kívül
+                        hagyja.</span
+                    >
+                </li>
+                <li>
+                    <code># print("Nem lesz kiírva a konzolra!")</code> -
+                    kódsorokat is ki tudunk kommentbe rakni. <br />
+                    <span class="kiemel">Ekkor a cél a hibakeresés!</span>
+                </li>
+                <li>
+                    <code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;# Behúzott sorok kezdése
+                        (függvény).</code
+                    >
+                    - <span class="kiemel">tabulátor</span>-nyi behúzás
+                    fontossága. <br /><span class="kiemel"
+                        >Lehet bármennyi, de 1-nél több szóköz!!! </span
+                    ><br />
+                    Figyeljük meg, hogy mely sorok vannak beljebb húzva, és
+                    mennyivel.<br />
+                    <span class="kiemel"
+                        >Egy kódblokkon belül mindig egyforma nagy behúzást
+                        használjunk!!! <br />Ha egy sor
+                        <code>:</code> karakterre végződik, akkor biztos behúzás
+                        lesz a következő sorban!!!</span
+                    >
+                </li>
+                <li>
+                    <code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;# Behúzott sorok vége
+                        (függvény).</code
+                    >
+                    - a kódblokk vége után mindig
+                    <span class="kiemel"
+                        >álljunk vissza az előző behúzás oszlopába</span
+                    >. <br /><span class="kiemel"
+                        >Az lépjünk vissza egy
+                        <code>tabulator</code>-nyit!!!</span
+                    >
+                    <br /><span class="kiemel"
+                        >Ehhez használjuk a
+                        <code>backspace</code> billentyűt!!!</span
+                    >
+                </li>
+                <li>
+                    <code
+                        >ujabbValtozo = "Most egy beágyazott \ <br />
+                        elágazás kódcsomagjában \ <br />
+                        vagyok!"</code
+                    >
+                    - hosszú kódsorok tördelésére a <code>\</code> karaktert
+                    hsználjuk.
+                </li>
+                <li>
+                    <code
+                        >""" <br />Többsoros komment jelölése, <br />ha nem
+                        akarunk minden <br />sor elé #-karaktert tenni!
+                        <br />"""</code
+                    >
+                    - többsoros komment jelölésére használt technika.
+                </li>
+            </ol>
+            <h3>Utasítások (statement):</h3>
+            <p>
+                A <span class="kiemel">számítógépes program</span> egy olyan
+                „instrukciók” sorozata, amelyeket a számítógépnek „végre kell
+                hajtania”.
+            </p>
+            <p>
+                Egy programozási nyelvben ezeket a programozási instrukciókat
+                <span class="kiemel">utasításoknak</span> nevezzük .
+            </p>
+            <p>
+                <span class="kiemel"
+                    >A Pythonban egy utasítás általában a sor végével
+                    végződik!</span
+                >
+                Nem kell pontosvesszőt <code>;</code>-t használni, mint sok más
+                programozási nyelvben (például C# vagy Java).
+            </p>
+            <ol>
+                <li>
+                    <code
+                        >valtozo1 = "Egy függvény "; valtozo2 = "kódcsomagjában
+                        vagyok!"
+                    </code>
+                    - értékadó utasítások. <br /><span class="kieml"
+                        >Több értékadó utasítás hajtható végre egyszerre
+                        <code>;</code>-vel elválasztva.</span
+                    >
+                </li>
+                <li>
+                    <code>a, b = 12, 24</code> - több értékadás történhet így
+                    is.
+                </li>
+                <li>
+                    <code>print(f"Szöveg: {valtozo1} {valtozo2}")</code> -
+                    <span class="kiemel">output</span> utasítás. <br />Írassunk
+                    ki valamit a konzolra.
+                </li>
+                <li>
+                    <code>nev = input("Mi a neved: ")</code> -
+                    <span class="kiemel">input</span> utasítás <br />Olvassunk
+                    be valamit a konzolról.
+                </li>
+            </ol>
+            <p>
+                <a
+                    href="./szintaxis_feladatok.html"
+                    id="feladat-link"
+                    >Feladatok</a
+                >
+            </p>
+        </div>
+    </body>
+</html>

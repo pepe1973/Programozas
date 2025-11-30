@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>Függvény feladatok</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1><a href="./fuggveny.html">Függvény feladatok</a></h1>
+            <div id="feladat-gombok">
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(0)"
+                >
+                    Feladat 1
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(1)"
+                >
+                    Feladat 2
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(2)"
+                >
+                    Feladat 3
+                </button>
+                <button
+                    class="feladat-gomb"
+                    onclick="kinyit(3)"
+                >
+                    Feladat 4
+                </button>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: block"
+            >
+                <p>Hozzuk egyszerűbb formára a következő kódot:</p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Kérem a nevedet: ");
+            string nev1 = Console.ReadLine();
+
+            Console.Write("Kérem a nevedet: ");
+            string nev2 = Console.ReadLine();
+
+            Console.Write("Kérem a nevedet: ");
+            string nev3 = Console.ReadLine();
+
+            Console.Write("Kérem a nevedet: ");
+            string nev4 = Console.ReadLine();
+
+            Console.Write("Kérem a nevedet: ");
+            string nev5 = Console.ReadLine();
+
+            Console.Write("Kérem a nevedet: ");
+            string nev6 = Console.ReadLine();
+
+            Console.ReadKey(true);
+        }
+    }
+}
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(0)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Udvozol();
+            Udvozol();
+            Udvozol();
+            Udvozol();
+            Udvozol();
+            Udvozol();
+
+            Console.ReadKey(true);
+        }
+
+        static public void Udvozol()
+        {
+            Console.Write("Kérem a nevedet: ");
+            string nev = Console.ReadLine();
+        }   
+    }
+}
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>Hozzuk egyszerűbb formára a következő kódot:</p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            int osszeg1 = 1 + 1;
+            Console.WriteLine(osszeg1);
+
+            int osszeg2 = 1 + 2;
+            Console.WriteLine(osszeg2);
+
+            int osszeg3 = 1 + 3;
+
+            Console.WriteLine(osszeg3);
+
+            int osszeg4 = 1 + 4;
+
+            Console.WriteLine(osszeg4);
+
+            int osszeg5 = 1 + 5;
+            Console.WriteLine(osszeg5);
+
+            int osszeg6 = 1 + 6;
+            Console.WriteLine(osszeg6);
+
+            int osszeg7 = 1 + 7;
+            Console.WriteLine(osszeg7);
+
+            int osszeg8 = 1 + 8;
+            Console.WriteLine(osszeg8);
+
+            int osszeg9 = 1 + 9;
+            Console.WriteLine(osszeg9);
+
+            int osszeg10 = 1 + 10;
+            Console.WriteLine(osszeg10);
+
+            Console.ReadKey(true);
+        }
+    }
+}
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(1)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Szamol(1);
+            Szamol(2);
+            Szamol(3);
+            Szamol(4);
+            Szamol(5);
+            Szamol(6);
+            Szamol(7);
+            Szamol(8);
+            Szamol(9);
+            Szamol(10);
+
+            Console.ReadKey(true);
+        }
+
+        static public void Szamol(int szam)
+        {
+            int osszeg = 1 + szam;
+            Console.WriteLine(osszeg);
+        }
+    }
+}
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Hozzuk egyszerűbb formára a következő kódot. Ez már egy
+                    kicsit összetettebb:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Most átlagot fogunk számolni.");
+
+            Console.Write("Kérem az első számot: ");
+            int elso1 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik1 = Int32.Parse(Console.ReadLine());
+            int osszeg1 = elso1 + masodik1;
+
+            Console.WriteLine("Kérjünk be két újabb számot!");
+
+            Console.Write("Kérem az első számot: ");
+            int elso2 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik2 = Int32.Parse(Console.ReadLine());
+            int osszeg2 = elso2 + masodik2;
+            
+            Console.WriteLine("Kérjünk be még két újabb számot!");
+
+            Console.Write("Kérem az első számot: ");
+            int elso3 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik3 = Int32.Parse(Console.ReadLine());
+            int osszeg3 = elso3 + masodik3;
+
+            double atlag = (double)(osszeg1 + osszeg2 + osszeg3) / 3;
+
+            Console.WriteLine($"Az összegek átlaga: {atlag}");
+
+            Console.ReadKey(true);
+        }
+    }
+}
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(2)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Most átlagot fogunk számolni.");
+            int osszeg1 = OsszegSzamol();
+
+            Console.WriteLine("Kérjünk be két újabb számot!");
+            int osszeg2 = OsszegSzamol();
+            
+            Console.WriteLine("Kérjünk be még két újabb számot!");
+            int osszeg3 = OsszegSzamol();
+
+            double atlag = (double)(osszeg1 + osszeg2 + osszeg3) / 3;
+
+            Console.WriteLine($"Az összegek átlaga: {atlag}");
+
+            Console.ReadKey(true);
+        }
+
+        static public int OsszegSzamol()
+        {
+            Console.Write("Kérem az első számot: ");
+            int elso = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik = Int32.Parse(Console.ReadLine());
+            int osszeg = elso + masodik;
+            return osszeg;
+        }
+    }
+}
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+            <div
+                class="feladat-tarto"
+                style="display: none"
+            >
+                <p>
+                    Hozzuk egyszerűbb formára a következő kódot. Bonyolítsuk
+                    tovább az előző feladatot. Minden összegzésnél hozzunk be
+                    egy újabb számot. Figyeljük meg, mennyivel egyszerűbb a
+                    függvényes megoldásnál a változtatás:
+                </p>
+                <div class="kod-tarto">
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Most átlagot fogunk számolni.");
+
+            Console.Write("Kérem az első számot: ");
+            int elso1 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik1 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a harmadik számot: ");
+            int harmadik1 = Int32.Parse(Console.ReadLine());
+            int osszeg1 = elso1 + masodik1 + harmadik1;
+
+            Console.WriteLine("Kérjünk be három újabb számot!");
+
+            Console.Write("Kérem az első számot: ");
+            int elso2 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik2 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a harmadik számot: ");
+            int harmadik2 = Int32.Parse(Console.ReadLine());
+            int osszeg2 = elso2 + masodik2 + harmadik2;
+
+            Console.WriteLine("Kérjünk be még három újabb számot!");
+
+            Console.Write("Kérem az első számot: ");
+            int elso3 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik3 = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a harmadik számot: ");
+            int harmadik3 = Int32.Parse(Console.ReadLine());
+            int osszeg3 = elso3 + masodik3 + harmadik3;
+
+            double atlag = (double)(osszeg1 + osszeg2 + osszeg3) / 3;
+
+            Console.WriteLine($"Az összegek átlaga: {atlag}");
+
+            Console.ReadKey(true);
+        }
+    }
+}
+			</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+                <button onclick="megoldas(3)">Megoldás</button>
+                <div
+                    class="rejtett kod-tarto"
+                    style="display: none"
+                >
+                    <div class="kod-bal">
+                        <p><code class="allomany">Program.cs</code></p>
+                        <pre><code>
+using System;
+
+namespace Proba
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Most átlagot fogunk számolni.");
+            int osszeg1 = OsszegSzamol();
+
+            Console.WriteLine("Kérjünk be három újabb számot!");
+            int osszeg2 = OsszegSzamol();
+
+            Console.WriteLine("Kérjünk be még három újabb számot!");
+            int osszeg3 = OsszegSzamol();
+
+            double atlag = (double)(osszeg1 + osszeg2 + osszeg3) / 3;
+
+            Console.WriteLine($"Az összegek átlaga: {atlag}");
+
+            Console.ReadKey(true);
+        }
+
+        static public int OsszegSzamol()
+        {
+            Console.Write("Kérem az első számot: ");
+            int elso = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a második számot: ");
+            int masodik = Int32.Parse(Console.ReadLine());
+            Console.Write("Kérem a harmadik számot: ");
+            int harmadik = Int32.Parse(Console.ReadLine());
+            int osszeg = elso + masodik + harmadik;
+            return osszeg;
+        }
+    }
+}
+				</code></pre>
+                    </div>
+                    <!-- <div class="kod-jobb"></div> -->
+                </div>
+            </div>
+        </div>
+        <script>
+            let rejtett = document.querySelectorAll('.rejtett');
+
+            function megoldas(i) {
+                if (rejtett[i].style.display === 'grid')
+                    rejtett[i].style.display = 'none';
+                else if (rejtett[i].style.display === 'none')
+                    rejtett[i].style.display = 'grid';
+            }
+
+            let feladatTarto = document.querySelectorAll('.feladat-tarto');
+
+            function kinyit(index) {
+                for (let i = 0; i < feladatTarto.length; i++) {
+                    if (i === index) {
+                        feladatTarto[i].style.display = 'block';
+                    } else {
+                        feladatTarto[i].style.display = 'none';
+                    }
+                }
+            }
+        </script>
+    </body>
+</html>
