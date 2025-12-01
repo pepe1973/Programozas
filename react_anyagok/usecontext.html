@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <link
+            rel="shortcut icon"
+            href="../logo.png"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="../stilus.css"
+        />
+        <title>UseContext</title>
+    </head>
+    <body>
+        <div class="kontener">
+            <h1>
+                <!-- <a href="./valtozok.html"
+                    ><img
+                        src="../angle-square-left.png"
+                        id="jobb-ikon"
+                /></a> -->
+                <a href="./index.html">Mi a useContext hook?</a>
+                <!-- <a href="#"
+                    ><img
+                        src="../angle-square-right.png"
+                        id="jobb-ikon"
+                /></a> -->
+            </h1>
+            <h3><ins>Kezdjük egy példával:</ins></h3>
+            <div class="kod-tarto">
+                <div class="kod-bal">
+                    <p><code class="allomany">UserContext.jsx</code></p>
+                    <pre><code>
+import { createContext, useState } from 'react';
+
+export const UserContext = createContext();
+
+const UserProvider = (props) => {
+    const [user, setUser] = useState('John Doe');
+
+    return (
+        &lt;UserContext.Provider value={{ user, setUser }}&gt;
+            {props.children}
+        &lt;/UserContext.Provider&gt;
+    );
+};
+
+export default UserProvider;
+			</code></pre>
+                </div>
+                <div class="kod-jobb">
+                    <p><code class="allomany">main.jsx</code></p>
+                    <pre><code>
+import UserProvider from './context/UserContext.jsx';
+import { createRoot } from 'react-dom/client';
+import './index.css';
+import App from './App.jsx';
+
+createRoot(document.getElementById('root')).render(
+    &lt;UserProvider&gt;
+        &lt;App /&gt;
+    &lt;/UserProvider&gt;
+);
+			</code></pre>
+                    <hr />
+                    <p><code class="allomany">App.jsx</code></p>
+                    <pre><code>
+import PageA from './pages/PageA.jsx';
+import PageB from './pages/PageB.jsx';
+
+function App() {
+    return (
+        &lt;&gt;
+            &lt;PageA /&gt;
+            &lt;PageB /&gt;
+        &lt;/&gt;
+    );
+}
+
+export default App;
+			</code></pre>
+                </div>
+            </div>
+            <ul>
+                <li>
+                    Hozzunk létre az <code>src</code> mappában egy
+                    <code>context</code> nevű mappát. <br />
+                    Ezen belül alkossuk meg a <code>UserContext.jsx</code> nevű
+                    állományt.
+                </li>
+                <li>
+                    A másik célja közvetlenül az elsőből következik. Az hogy
+                    elég csak egy helyen javítani a felmerülő hibákat. És nem
+                    mint a példában legalább két helyen.
+                </li>
+            </ul>
+            <div class="kod-tarto">
+                <div class="kod-bal">
+                    <p><code class="allomany">PageA.jsx</code></p>
+                    <pre><code>
+import { useContext } from 'react';
+import { UserContext } from '../context/UserContext';
+
+const PageA = () => {
+    const { user } = useContext(UserContext);
+
+    return (
+        &lt;div&gt;
+            &lt;h1&gt;Hello {user}&lt;/h1&gt;
+        &lt;/div&gt;
+    );
+};
+
+export default PageA;
+			</code></pre>
+                </div>
+                <div class="kod-jobb">
+                    <p><code class="allomany">PageB.jsx</code></p>
+                    <pre><code>
+import { useContext, useState } from 'react';
+import { UserContext } from '../context/UserContext';
+
+const PageB = () => {
+    const [name, setName] = useState('');
+    const { setUser } = useContext(UserContext);
+
+    const atnevez = () => {
+        setUser(name);
+    };
+
+    return (
+        &lt;div&gt;
+            &lt;input
+                type="text"
+                onChange={(e) => setName(e.target.value)}
+            /#&gt;
+            &lt;button onClick={atnevez}#&gt;Átnevez&lt;/button#&gt;
+        &lt;/div#&gt;
+    );
+};
+
+export default PageB;
+
+			</code></pre>
+                </div>
+            </div>
+            <h3><ins>Felépítése:</ins></h3>
+            <ol>
+                <li>
+                    <code>def</code> - egy szó, annak jelölésére, hogy most egy
+                    függvényt fogunk létrehozni.
+                </li>
+                <!-- <li>
+                    <span class="kiemel"
+                        >Kötelező szóköz a <code>def</code> után!</span
+                    >
+                </li> -->
+                <li>
+                    <code>osszeadas</code> - a függvény neve.
+                    <span class="kiemel"
+                        >Ezzel tudunk rá a későbbiekben hivatkozni!</span
+                    >
+                </li>
+                <li>
+                    <code>(elsoSzam, masodikSzam)</code> - paraméterlista.
+                    <br /><span class="kiemel"
+                        >Nem kötelező paraméterértéket tartalmaznia! Ekkor simán
+                        csak: (). De ez akkor is kötelező!!!</span
+                    ><br />
+                    Ezeket a változókat fogom használni a függvény belsejében.
+                    <br />Ezek majd a hívás helyén kapnak konkrét értéket. Ekkor
+                    már <span class="kiemel">argumentum</span>oknak hívjuk
+                    őket.<br /><b>Például:</b> <code>osszeadas(12, 24)</code
+                    ><br /><b>Például:</b>
+                    <code>osszeadas(-89, 65)</code>
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >Az elmaradhatatlan <code>:</code> a sor végén!!!</span
+                    >
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >A szintén elmaradhatatlan <code>tabulator</code>-nyi
+                        behúzás a következő sor(ok) elején!!!</span
+                    >
+                </li>
+                <li>
+                    <code
+                        >&nbsp;&nbsp;&nbsp;&nbsp;osszeg = elsoSzam +
+                        masodikSzam</code
+                    >
+                    - maga a függvény törzse.
+                    <span class="kiemel">Több sorból is állhat!</span>
+                </li>
+                <li>
+                    <code>&nbsp;&nbsp;&nbsp;&nbsp;return osszeg</code> - a
+                    függvény visszatérési értéke.
+                    <span class="kiemel">Nem kötelező!</span> <br />Általában
+                    valamilyen számítási folyamat végeredménye. <br />
+                    <span class="kiemel"
+                        >Ezzel az értékkel később még szeretnénk dolgozni a
+                        hívás helyén.</span
+                    >
+                    <br />
+                    <span class="kiemel"
+                        >Ezután már semmit nem szabad írni a függvénybe!!!</span
+                    >
+                    <br />
+                    Esetleg csak kommentet.
+                </li>
+                <li>
+                    <span class="kiemel"
+                        >Miután befejeztük a függvény szerkesztését, mindig
+                        visszalépünk a <code>def</code> vonalába a
+                        szerkesztőben!!!</span
+                    >
+                </li>
+            </ol>
+            <p>
+                <a
+                    href="./fuggveny_feladatok.html"
+                    id="feladat-link"
+                    >Feladatok</a
+                >
+            </p>
+        </div>
+    </body>
+</html>
